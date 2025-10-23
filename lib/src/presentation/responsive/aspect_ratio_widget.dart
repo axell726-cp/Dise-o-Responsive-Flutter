@@ -20,17 +20,17 @@ class AspectRatioWidget extends StatelessWidget {
           children: [
             ClipRRect(
               borderRadius: BorderRadius.circular(4),
-              child: Image.asset(
-                'assets/img/fondito.jpg',
-                fit: BoxFit.cover,
-              ),
+              child: Image.asset('assets/img/fondito.jpeg', fit: BoxFit.cover),
             ),
             Container(
               alignment: Alignment.bottomRight,
               padding: const EdgeInsets.all(8),
               child: Container(
                 color: Colors.black.withOpacity(0.5),
-                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 4,
+                ),
                 child: Text(
                   'Ratio: $ratio',
                   style: const TextStyle(

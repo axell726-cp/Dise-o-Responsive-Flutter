@@ -39,7 +39,13 @@ class OrientationBuilderPage extends StatelessWidget {
                   ? Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        Text('Modo Vertical', style: TextStyle(fontSize: width * 0.06, fontWeight: FontWeight.bold)),
+                        Text(
+                          'Modo Vertical',
+                          style: TextStyle(
+                            fontSize: width * 0.06,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
                         SizedBox(height: height * 0.02),
                         Stack(
                           children: [
@@ -47,12 +53,15 @@ class OrientationBuilderPage extends StatelessWidget {
                               width: width * 0.5,
                               height: height * 0.15,
                               decoration: BoxDecoration(
-                                border: Border.all(color: Colors.teal, width: 2),
+                                border: Border.all(
+                                  color: Colors.teal,
+                                  width: 2,
+                                ),
                               ),
                               child: ClipRRect(
                                 borderRadius: BorderRadius.circular(4),
                                 child: Image.asset(
-                                  'assets/img/fondito.jpg',
+                                  'assets/img/fondito.jpeg',
                                   fit: BoxFit.cover,
                                 ),
                               ),
@@ -62,8 +71,17 @@ class OrientationBuilderPage extends StatelessWidget {
                               bottom: 8,
                               child: Container(
                                 color: Colors.black.withOpacity(0.5),
-                                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                                child: const Text('Vertical', style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold)),
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 8,
+                                  vertical: 2,
+                                ),
+                                child: const Text(
+                                  'Vertical',
+                                  style: TextStyle(
+                                    color: Colors.white,
+                                    fontWeight: FontWeight.bold,
+                                  ),
+                                ),
                               ),
                             ),
                           ],
@@ -73,7 +91,10 @@ class OrientationBuilderPage extends StatelessWidget {
                           widthFactor: 0.7,
                           child: ElevatedButton(
                             onPressed: () {},
-                            child: Text('Botón en Vertical', style: TextStyle(fontSize: width * 0.04)),
+                            child: Text(
+                              'Botón en Vertical',
+                              style: TextStyle(fontSize: width * 0.04),
+                            ),
                           ),
                         ),
                       ],
@@ -87,12 +108,15 @@ class OrientationBuilderPage extends StatelessWidget {
                               width: width * 0.18,
                               height: height * 0.12,
                               decoration: BoxDecoration(
-                                border: Border.all(color: Colors.teal, width: 2),
+                                border: Border.all(
+                                  color: Colors.teal,
+                                  width: 2,
+                                ),
                               ),
                               child: ClipRRect(
                                 borderRadius: BorderRadius.circular(4),
                                 child: Image.asset(
-                                  'assets/img/fondito.jpg',
+                                  'assets/img/fondito.jpeg',
                                   fit: BoxFit.cover,
                                 ),
                               ),
@@ -102,8 +126,17 @@ class OrientationBuilderPage extends StatelessWidget {
                               bottom: 8,
                               child: Container(
                                 color: Colors.black.withOpacity(0.5),
-                                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                                child: const Text('Horizontal', style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold)),
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 8,
+                                  vertical: 2,
+                                ),
+                                child: const Text(
+                                  'Horizontal',
+                                  style: TextStyle(
+                                    color: Colors.white,
+                                    fontWeight: FontWeight.bold,
+                                  ),
+                                ),
                               ),
                             ),
                           ],
@@ -113,13 +146,22 @@ class OrientationBuilderPage extends StatelessWidget {
                           mainAxisSize: MainAxisSize.min,
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Text('Modo Horizontal', style: TextStyle(fontSize: width * 0.04, fontWeight: FontWeight.bold)),
+                            Text(
+                              'Modo Horizontal',
+                              style: TextStyle(
+                                fontSize: width * 0.04,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
                             SizedBox(height: height * 0.02),
                             FractionallySizedBox(
                               widthFactor: 0.7,
                               child: ElevatedButton(
                                 onPressed: () {},
-                                child: Text('Botón en Horizontal', style: TextStyle(fontSize: width * 0.04)),
+                                child: Text(
+                                  'Botón en Horizontal',
+                                  style: TextStyle(fontSize: width * 0.04),
+                                ),
                               ),
                             ),
                           ],

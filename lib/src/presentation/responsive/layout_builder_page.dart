@@ -42,23 +42,49 @@ class LayoutBuilderPage extends StatelessWidget {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Text('Layout Horizontal', style: TextStyle(fontSize: width * 0.04, fontWeight: FontWeight.bold)),
+                              Text(
+                                'Layout Horizontal',
+                                style: TextStyle(
+                                  fontSize: width * 0.04,
+                                  fontWeight: FontWeight.bold,
+                                ),
+                              ),
                               SizedBox(height: height * 0.02),
-                              Text('Cuando el ancho es mayor a 600px, el contenido se muestra en horizontal.'),
+                              Text(
+                                'Cuando el ancho es mayor a 600px, el contenido se muestra en horizontal.',
+                              ),
                             ],
                           ),
                         ),
                         SizedBox(width: width * 0.04),
-                        Image.asset('assets/img/fondito.jpg', width: width * 0.18, height: height * 0.12, fit: BoxFit.cover),
+                        Image.asset(
+                          'assets/img/fondito.jpeg',
+                          width: width * 0.18,
+                          height: height * 0.12,
+                          fit: BoxFit.cover,
+                        ),
                       ],
                     )
                   : Column(
                       children: [
-                        Text('Layout Vertical', style: TextStyle(fontSize: width * 0.06, fontWeight: FontWeight.bold)),
+                        Text(
+                          'Layout Vertical',
+                          style: TextStyle(
+                            fontSize: width * 0.06,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
                         SizedBox(height: height * 0.02),
-                        Image.asset('assets/img/fondito.jpg', width: width * 0.5, height: height * 0.15, fit: BoxFit.cover),
+                        Image.asset(
+                          'assets/img/fondito.jpeg',
+                          width: width * 0.5,
+                          height: height * 0.15,
+                          fit: BoxFit.cover,
+                        ),
                         SizedBox(height: height * 0.02),
-                        Text('Cuando el ancho es menor a 600px, el contenido se muestra en vertical.'),
+                        Text(
+                          'Cuando el ancho es menor a 600px, el contenido se muestra en vertical.',
+                        ),
                       ],
                     ),
             ),

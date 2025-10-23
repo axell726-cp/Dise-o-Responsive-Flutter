@@ -25,7 +25,13 @@ class AspectRatioPage extends StatelessWidget {
                   padding: EdgeInsets.all(width * 0.03),
                   child: Column(
                     children: [
-                      Text('16/9', style: TextStyle(fontWeight: FontWeight.bold, fontSize: width * 0.045)),
+                      Text(
+                        '16/9',
+                        style: TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: width * 0.045,
+                        ),
+                      ),
                       AspectRatio(
                         aspectRatio: 16 / 9,
                         child: Container(
@@ -33,7 +39,7 @@ class AspectRatioPage extends StatelessWidget {
                             border: Border.all(color: Colors.purple, width: 2),
                           ),
                           child: Image.asset(
-                            'assets/img/fondito.jpg',
+                            'assets/img/fondito.jpeg',
                             fit: BoxFit.cover,
                           ),
                         ),
@@ -49,7 +55,13 @@ class AspectRatioPage extends StatelessWidget {
                   padding: EdgeInsets.all(width * 0.03),
                   child: Column(
                     children: [
-                      Text('3/2', style: TextStyle(fontWeight: FontWeight.bold, fontSize: width * 0.045)),
+                      Text(
+                        '3/2',
+                        style: TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: width * 0.045,
+                        ),
+                      ),
                       AspectRatio(
                         aspectRatio: 3 / 2,
                         child: Container(
@@ -57,7 +69,7 @@ class AspectRatioPage extends StatelessWidget {
                             border: Border.all(color: Colors.purple, width: 2),
                           ),
                           child: Image.asset(
-                            'assets/img/fondito.jpg',
+                            'assets/img/fondito.jpeg',
                             fit: BoxFit.cover,
                           ),
                         ),
@@ -73,7 +85,13 @@ class AspectRatioPage extends StatelessWidget {
                   padding: EdgeInsets.all(width * 0.03),
                   child: Column(
                     children: [
-                      Text('4/3', style: TextStyle(fontWeight: FontWeight.bold, fontSize: width * 0.045)),
+                      Text(
+                        '4/3',
+                        style: TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: width * 0.045,
+                        ),
+                      ),
                       AspectRatio(
                         aspectRatio: 4 / 3,
                         child: Container(
@@ -81,7 +99,7 @@ class AspectRatioPage extends StatelessWidget {
                             border: Border.all(color: Colors.purple, width: 2),
                           ),
                           child: Image.asset(
-                            'assets/img/fondito.jpg',
+                            'assets/img/fondito.jpeg',
                             fit: BoxFit.cover,
                           ),
                         ),

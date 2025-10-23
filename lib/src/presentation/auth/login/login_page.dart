@@ -17,7 +17,7 @@ class LoginPage extends StatelessWidget {
           children: [
             // 🔹 Fondo
             Image.asset(
-              'assets/img/fondito.jpg',
+              'assets/img/fondito.jpeg',
               width: MediaQuery.of(context).size.width,
               height: MediaQuery.of(context).size.height,
               fit: BoxFit.cover,

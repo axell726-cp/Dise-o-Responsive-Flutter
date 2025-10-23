@@ -46,7 +46,7 @@ class MediaQueryPage extends StatelessWidget {
               ),
               SizedBox(height: height * 0.03),
               Image.asset(
-                'assets/img/fondito.jpg',
+                'assets/img/fondito.jpeg',
                 width: width * (isWide ? 0.3 : 0.5),
                 height: height * (isWide ? 0.2 : 0.15),
                 fit: BoxFit.cover,
@@ -56,23 +56,36 @@ class MediaQueryPage extends StatelessWidget {
                 widthFactor: isWide ? 0.5 : 0.8,
                 child: ElevatedButton(
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: isWide ? Colors.blueGrey : Colors.deepPurple,
+                    backgroundColor: isWide
+                        ? Colors.blueGrey
+                        : Colors.deepPurple,
                     foregroundColor: Colors.white,
                     padding: EdgeInsets.symmetric(
                       horizontal: width * 0.04,
                       vertical: height * 0.02,
                     ),
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(12),
+                    ),
                   ),
                   onPressed: () {
                     ScaffoldMessenger.of(context).showSnackBar(
                       SnackBar(
-                        content: Text(isWide ? '¡Estás en modo escritorio!' : '¡Estás en modo móvil!'),
-                        backgroundColor: isWide ? Colors.blueGrey : Colors.deepPurple,
+                        content: Text(
+                          isWide
+                              ? '¡Estás en modo escritorio!'
+                              : '¡Estás en modo móvil!',
+                        ),
+                        backgroundColor: isWide
+                            ? Colors.blueGrey
+                            : Colors.deepPurple,
                       ),
                     );
                   },
-                  child: Text(isWide ? 'Modo Escritorio' : 'Modo Móvil', style: TextStyle(fontSize: width * 0.04)),
+                  child: Text(
+                    isWide ? 'Modo Escritorio' : 'Modo Móvil',
+                    style: TextStyle(fontSize: width * 0.04),
+                  ),
                 ),
               ),
             ],
